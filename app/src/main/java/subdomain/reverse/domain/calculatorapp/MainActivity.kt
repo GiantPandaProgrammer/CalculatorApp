@@ -172,6 +172,7 @@ class MainActivity : AppCompatActivity() {
                 }
 
                 val exp = Expression(firstNumValue!!, 0f, op!!)
+                ExpressionStore.history.add(exp)
                 calculateExpression(exp)
             }
         }
@@ -185,6 +186,7 @@ class MainActivity : AppCompatActivity() {
                 }
 
                 val exp = Expression(firstNumValue!!, 0f, op!!)
+                ExpressionStore.history.add(exp)
                 calculateExpression(exp)
             }
         }
